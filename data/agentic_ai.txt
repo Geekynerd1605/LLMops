@@ -1,0 +1,21 @@
+Agentic AI
+
+Agentic AI refers to artificial intelligence systems that can act
+autonomously, make decisions, and take actions toward achieving specific
+goals with minimal human intervention.
+
+Key Characteristics: - Autonomy: Operates independently without constant
+human guidance. - Goal-oriented behavior: Designed to achieve defined
+objectives. - Decision-making: Evaluates options and chooses optimal
+actions. - Adaptability: Learns from environment and improves over time.
+
+Examples: - AI agents that plan and execute tasks - Autonomous
+vehicles - Personal AI assistants that manage workflows
+
+Use Cases: - Customer support automation - Software development
+assistance - Data analysis and reporting - Robotics and industrial
+automation
+
+Conclusion: Agentic AI represents a shift from passive AI systems to
+proactive, decision-making entities that can significantly enhance
+productivity and innovation.
